@@ -1,0 +1,43 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #2b2e56;
+}
+
+html {
+  font-size: 62.5%;
+}
+.red {
+  background-color: #ec3437;
+}
+.green {
+  background-color: #6dbe4f;
+}
+.yellow {
+  background-color: #fbb22f;
+}
+
+.container {
+  font-size: 3rem;
+  margin: 100px 200px;
+  height: 75vh;
+  
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+#box-1{
+    grid-column: 1/4;
+}
+#box-3{
+    grid-column:2/4 ;
+}
+#box-4{
+    grid-column: 1/4;
+}

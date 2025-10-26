@@ -1,0 +1,46 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #2b2e56;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+.container {
+  font-size: 3rem;
+  margin: 100px 200px;
+  height: 75vh;
+  
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.red {
+  background-color: #ec3437;
+}
+.green {
+  background-color: #6dbe4f;
+}
+.yellow {
+  background-color: #fbb22f;
+}
+/* #box-2 {
+  grid-column: 1 / 4;
+}
+#box-1 {
+  grid-row: 1 / 4;
+}
+
+#box-6 {
+  grid-column: 4 / 5;
+  grid-row: 2 /4;
+} */
